@@ -1,0 +1,12 @@
+name: First Workflow
+on: push
+jobs:
+    test-job:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Welcome message for testig
+              run: echo "Executing the test job"
+            - name: checkout repository
+              run: actions/checkout@v4
+            - name: Readme file content
+              run: cat README.md
