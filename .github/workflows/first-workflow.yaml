@@ -7,6 +7,6 @@ jobs:
             - name: Welcome message for testig
               run: echo "Executing the test job"
             - name: checkout repository
-              run: actions/checkout@v4
+              uses: actions/checkout@v4
             - name: Readme file content
               run: cat README.md
